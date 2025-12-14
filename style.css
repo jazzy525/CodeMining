@@ -1,0 +1,56 @@
+/*style.css*/
+body{
+    font-family: Arial ,sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(logo\ coding\ 3.jpeg);
+}
+header{
+    background-image: url(logo\ coding\ 3.jpeg);
+    padding: 20px;
+    text-align: center;
+}
+nav{
+    background-color: #3d5c5c;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+nav ul li{
+    float: left;
+}
+nav ul li a{
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    background-color: #ffa64d;
+}
+section{
+    padding: 20px;
+}
+.center{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 25%;
+}
+footer{
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+    display: inline-block;
+}
